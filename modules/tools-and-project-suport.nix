@@ -50,7 +50,7 @@
     # not really used, but experimenting with
     codex # openai coding agent
     # codex-acp # currently installed via zed plugin
-    opencode # community driven coding agent (js)
+    # opencode # community driven coding agent (js)
     tuicr # code review tui for github and gitlab, but also with support for getting that feedback to an agent
     agent-browser # like rodney, a browser that allows the agent to access websites.
 
