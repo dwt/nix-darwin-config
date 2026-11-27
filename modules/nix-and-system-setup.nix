@@ -63,7 +63,8 @@
       # Protect builds against accidentally pulling in dependencies from the host system
       # failed a rust build! Similar to https://github.com/NixOS/nixpkgs/pull/431236#issuecomment-3193377295
       # Some packages (especially qt5 based) need the relaxed sandbox to access icu files
-      sandbox = "relaxed";
+      # https://git.lix.systems/lix-project/lix/issues/1304 currently broken in lix
+      sandbox = false; # bool: true/false or str:relaxed
       # disable temporarily with `--option sandbox false`
 
       # far better default output
