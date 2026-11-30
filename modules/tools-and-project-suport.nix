@@ -106,6 +106,7 @@
     jless # structured less for yaml/json
     timg # display images in terminal
     viu # display images in terminal
+    qrtool # create and decode qr codes
     pup # parse html from the command line
 
     # git stuff
