@@ -131,7 +131,7 @@
     pstree # shows tree of processes
     glances # better top
     # not in stable yet as of 2025-03-19
-    nvtopPackages.apple # gpu utilization top
+    nvtop # gpu utilization top
     btop # better top with visualization
     # macpm # apple power manager information
     ncdu # find large files
