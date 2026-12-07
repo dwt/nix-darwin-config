@@ -146,6 +146,9 @@
     # working with kubernetes
     kubectl # kubernetes cli
     kubectl-df-pv # df like display for persistent volumes
+    kubectl-tree # show trees of k8s objects
+    kubectl-explore # use fzf to find and explain k8s objects
+    kubectl-ktop # top like display of k8s objects
     kubectx # switch between kubernetes contexts and namespaces
     k9s # k8s tui
     kubeseal # encrypt secrets for kubernetes
