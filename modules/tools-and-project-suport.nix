@@ -145,7 +145,7 @@
 
     # working with kubernetes
     kubectl # kubernetes cli
-    kubectl-df-pv # df like display for persistent volumes
+    kubectl-df-pv # df like display for persistent volumes. Confusingly called as `df-pv` not `kubectl df-pv`
     kubectl-tree # show trees of k8s objects
     kubectl-explore # use fzf to find and explain k8s objects
     kubectl-ktop # top like display of k8s objects
