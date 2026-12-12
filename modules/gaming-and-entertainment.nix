@@ -25,7 +25,7 @@
 
   nixpkgs.config.allowUnfreePackages = [
     "ut1999"
-    "quake3-ioquake3-0-unstable-2026-07-19"
+    "quake3-ioquake3-0-unstable-2026-11-04"
     "quake3arenadata"
     "pak0.pk3"
     "quake3-pointrelease"
