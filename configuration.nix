@@ -10,7 +10,7 @@
     ./modules/nixpkgs.nix
     ./modules/nix-and-system-setup.nix
     ./modules/sudo-with-biometrics.nix
-    ./modules/nix-linux-rosetta-builder.nix
+    ./modules/nix-linux-builder.nix
     ./modules/enable-fish-support.nix
     ./modules/nix-development-and-debugging.nix
 

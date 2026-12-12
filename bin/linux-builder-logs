@@ -1,0 +1,3 @@
+#!/bin/sh
+
+/usr/bin/log stream --predicate 'subsystem == "systems.applicative.vzvm"'

@@ -1,3 +1,0 @@
-#!/bin/sh
-
-sudo launchctl kill -15  system/org.nixos.rosetta-builderd

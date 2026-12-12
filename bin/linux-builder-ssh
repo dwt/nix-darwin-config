@@ -1,0 +1,3 @@
+#!/bin/sh
+
+sudo ssh -p 31022 -i /etc/nix/builder_ed25519 builder@127.0.0.1 "$@"

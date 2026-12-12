@@ -15,10 +15,6 @@
     # nix-darwin.url = "github:nix-darwin/nix-darwin/nix-darwin-25.11"; # should I ever want to go back to a stable branch
     nix-darwin.url = "github:nix-darwin/nix-darwin/master";
     nix-darwin.inputs.nixpkgs.follows = "nixpkgs";
-    nix-rosetta-builder.url = "github:cpick/nix-rosetta-builder";
-    # when I want to test changes from me
-    # nix-rosetta-builder.url = "github:dwt/nix-rosetta-builder/cleanup-on-disable";
-    nix-rosetta-builder.inputs.nixpkgs.follows = "nixpkgs";
     nix-index-database.url = "github:nix-community/nix-index-database";
     nix-index-database.inputs.nixpkgs.follows = "nixpkgs";
 
