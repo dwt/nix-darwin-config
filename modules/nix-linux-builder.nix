@@ -8,6 +8,7 @@
   # https://github.com/applicative-systems/vzvm
   nix.linux-builder = {
     enable = true;
+    # FIXME upstream fix or prepare alternative. If the wrong (base: lix, nix in script is used, adding the ssh-key of the guest hangs)
     package = pkgs.darwin.linux-builder-vz.override {
       modules = [
         {
